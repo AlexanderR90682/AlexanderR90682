@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hey, I'm AlexanderR90682 📚
 
-<!--
-**AlexanderR90682/AlexanderR90682** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Graphics programmer · Writing more Elixir
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- testing
+- self-hosting
+- `SQL & PostgreSQL`
+- `TypeScript & React`
+- `Swift & iOS`
+- `OCaml`
+- `Python & Django`
+- `Python & SQL`
+- `JavaScript & React`
+- Into baking bread
+- A firm believer in good documentation
+- 🔭 Currently building my dotfiles
+- 💬 Ask me about open source
